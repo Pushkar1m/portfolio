@@ -1,0 +1,141 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    overflow-x:hidden;
+}
+
+.custom-navbar{
+    background:#0d1117;
+    padding:15px 0;
+}
+
+.hero-section{
+    min-height:100vh;
+    background:linear-gradient(to right,#0f172a,#1e293b);
+    color:white;
+    padding-top:100px;
+}
+
+.hero-image{
+    width:350px;
+    height:350px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid white;
+    animation:float 3s ease-in-out infinite;
+}
+
+
+@keyframes float{
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-15px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+}
+
+.about-image{
+    width:350px;
+    height:350px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid white;
+}
+
+.skills-section{
+    background:#f8fafc;
+}
+
+.skill-card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.4s;
+}
+
+.skill-card:hover{
+    transform:translateY(-10px);
+}
+
+.text-purple{
+    color:#6f42c1;
+}
+
+.project-card{
+    border:none;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.4s;
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+}
+
+.contact-section{
+    background:#0f172a;
+}
+
+.contact-form{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    padding:12px;
+}
+
+footer{
+    letter-spacing:1px;
+}
+
+@media(max-width:768px){
+
+    .hero-section{
+        text-align:center;
+        padding:120px 20px 60px;
+    }
+
+    .hero-image{
+        width:220px;
+        height:220px;
+        margin-top:30px;
+    }
+
+    .display-4{
+        font-size:2.5rem;
+    }
+
+    .navbar-nav{
+        text-align:center;
+        margin-top:15px;
+    }
+
+    .about-image{
+        width:220px;
+        height:220px;
+    }
+
+    .skill-card{
+        margin-bottom:20px;
+    }
+
+    .contact-form{
+        padding:20px;
+    }
+}
